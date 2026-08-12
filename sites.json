@@ -6,6 +6,11 @@
       "name": "legal tools",
       "sites": [
         {
+          "name": "Potential Cases",
+          "url": "https://potential-cases-4awj.onrender.com/",
+          "blurb": "potential / incoming case intake"
+        },
+        {
           "name": "Dibs",
           "url": "https://dibs-y9ur.onrender.com/",
           "blurb": "claim-it-first case desk board"
@@ -49,6 +54,11 @@
           "name": "BreachRadar",
           "url": "https://breachradar-wl84.onrender.com/",
           "blurb": "SEC cybersecurity breach filings monitor"
+        },
+        {
+          "name": "Cookie Dashboard",
+          "url": "https://cookie-dashboard.mydatabreachattorney.com/board",
+          "blurb": "data-breach / cookie case pipeline (has its own login)"
         }
       ]
     }
